@@ -15,7 +15,7 @@ export default ((opts?: Options) => {
       <footer class={`${displayClass ?? ""}`}>
         <p>
           {i18n(cfg.locale).components.footer.createdWith}{" "}
-          <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a> © {year}
+          <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a> © {year}.  Content is licensed: <a href="https://creativecommons.org/share-your-work/use-remix/cc-licenses/#by-nc-sa">CC BY-NC-SA 4.0</a>
         </p>
       </footer>
     )
